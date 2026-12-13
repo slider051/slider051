@@ -33,8 +33,8 @@
     <a href="https://github.com/slider051" target="_blank">
       <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=GitHub&logoColor=white"/>
     </a>
-    <a href="https://github.com/slider051/web-portfolio">
-      <img src="https://img.shields.io/badge/Web_Portfolio-0284C7?style=for-the-badge&logo=github&logoColor=white"/>
+    <a href="https://github.com/slider051/portfolio">
+      <img src="https://img.shields.io/badge/Portfolio-0284C7?style=for-the-badge&logo=github&logoColor=white"/>
     </a>
   </p>
 
@@ -48,7 +48,7 @@
 
   <br/><br/>
 
-  <p><a href="https://github.com/slider051/web-portfolio/tree/main/projects/django-articles"><b>Django 게시판</b></a>　·　<a href="https://github.com/slider051/web-portfolio/tree/main/projects/campnote"><b>CampNote</b></a>　·　<a href="https://github.com/slider051/web-portfolio/tree/main/projects/notion-math-converter"><b>AI → Notion 수식 변환기</b></a></p>
+  <p><a href="https://github.com/slider051/portfolio/tree/main/learning/django"><b>Django 게시판</b></a>　·　<a href="https://github.com/slider051/portfolio/tree/main/projects/campnote"><b>CampNote</b></a>　·　<a href="https://github.com/slider051/portfolio/tree/main/projects/notion-math-converter"><b>AI → Notion 수식 변환기</b></a></p>
 
   <!-- 4. 3D Keycaps Skill Deck -->
   <h2>🎹 3D Tactile Skill Deck</h2>
