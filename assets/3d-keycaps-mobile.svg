@@ -1,0 +1,192 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 460 1050" width="460" height="1050" font-family="Segoe UI, Arial, Malgun Gothic, sans-serif">
+  <title>slider051 · Skills</title>
+  <defs>
+    <filter id="keyShadow" x="-15%" y="-15%" width="130%" height="140%">
+      <feDropShadow dx="0" dy="8" stdDeviation="5" flood-color="#020617" flood-opacity="0.55"/>
+    </filter>
+    <linearGradient id="boardBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0f172a"/>
+      <stop offset="100%" stop-color="#1e293b"/>
+    </linearGradient>
+  </defs>
+
+  <style>
+    .k1 { animation: press 4s ease-in-out 0.0s infinite; }
+    .k2 { animation: press 4s ease-in-out 0.5s infinite; }
+    .k3 { animation: press 4s ease-in-out 1.0s infinite; }
+    .k4 { animation: press 4s ease-in-out 1.5s infinite; }
+    .k5 { animation: press 4s ease-in-out 2.0s infinite; }
+    .k6 { animation: press 4s ease-in-out 2.5s infinite; }
+    .k7 { animation: press 4s ease-in-out 3.0s infinite; }
+    .k8 { animation: press 4s ease-in-out 3.5s infinite; }
+    @keyframes press {
+      0%, 22%, 100% { transform: translateY(0px); }
+      10% { transform: translateY(6px); }
+    }
+    @media (prefers-reduced-motion: reduce) { g { animation: none !important; } }
+  </style>
+<rect x="2" y="2" width="456" height="1046" rx="22" fill="url(#boardBg)" stroke="#334155" stroke-width="2"/>
+<g transform="translate(18 18)"><rect width="6" height="21" rx="3" fill="#14b8a6"/><text x="16" y="17" font-size="19" font-weight="700" fill="#f8fafc">언어 및 프레임워크</text><text x="424" y="16" text-anchor="end" font-size="12" fill="#14b8a6" letter-spacing="1.2">LANGUAGES &amp; FRAMEWORKS</text></g>
+<g transform="translate(18.0 52)" filter="url(#keyShadow)">
+  <title>Python · 3</title>
+  <rect y="10" width="206.0" height="76" rx="15" fill="#0f766e"/>
+  <g class="k1">
+    <rect width="206.0" height="76" rx="15" fill="#14b8a6"/>
+    <rect x="5" y="3" width="196.0" height="66" rx="11" fill="#dcfdf4"/>
+    <text x="103.0" y="33" fill="#074d48" text-anchor="middle" font-size="22" font-weight="700">Python</text>
+    <path transform="translate(80.0 52)" d="M0 -9 2.65 -3 9 -2.8 4 1.6 5.6 8 0 4.4 -5.6 8 -4 1.6 -9 -2.8 -2.65 -3Z" stroke-linejoin="round" fill="#d97706" stroke="#b45309" stroke-opacity="1" stroke-width="1.4"/><path transform="translate(103.0 52)" d="M0 -9 2.65 -3 9 -2.8 4 1.6 5.6 8 0 4.4 -5.6 8 -4 1.6 -9 -2.8 -2.65 -3Z" stroke-linejoin="round" fill="#d97706" stroke="#b45309" stroke-opacity="1" stroke-width="1.4"/><path transform="translate(126.0 52)" d="M0 -9 2.65 -3 9 -2.8 4 1.6 5.6 8 0 4.4 -5.6 8 -4 1.6 -9 -2.8 -2.65 -3Z" stroke-linejoin="round" fill="#d97706" stroke="#b45309" stroke-opacity="1" stroke-width="1.4"/>
+  </g>
+</g>
+<g transform="translate(236.0 52)" filter="url(#keyShadow)">
+  <title>Django · 3</title>
+  <rect y="10" width="206.0" height="76" rx="15" fill="#0f766e"/>
+  <g class="k2">
+    <rect width="206.0" height="76" rx="15" fill="#14b8a6"/>
+    <rect x="5" y="3" width="196.0" height="66" rx="11" fill="#dcfdf4"/>
+    <text x="103.0" y="33" fill="#074d48" text-anchor="middle" font-size="22" font-weight="700">Django</text>
+    <path transform="translate(80.0 52)" d="M0 -9 2.65 -3 9 -2.8 4 1.6 5.6 8 0 4.4 -5.6 8 -4 1.6 -9 -2.8 -2.65 -3Z" stroke-linejoin="round" fill="#d97706" stroke="#b45309" stroke-opacity="1" stroke-width="1.4"/><path transform="translate(103.0 52)" d="M0 -9 2.65 -3 9 -2.8 4 1.6 5.6 8 0 4.4 -5.6 8 -4 1.6 -9 -2.8 -2.65 -3Z" stroke-linejoin="round" fill="#d97706" stroke="#b45309" stroke-opacity="1" stroke-width="1.4"/><path transform="translate(126.0 52)" d="M0 -9 2.65 -3 9 -2.8 4 1.6 5.6 8 0 4.4 -5.6 8 -4 1.6 -9 -2.8 -2.65 -3Z" stroke-linejoin="round" fill="#d97706" stroke="#b45309" stroke-opacity="1" stroke-width="1.4"/>
+  </g>
+</g>
+<g transform="translate(18.0 151)" filter="url(#keyShadow)">
+  <title>JS · 1</title>
+  <rect y="10" width="206.0" height="76" rx="15" fill="#0f766e"/>
+  <g class="k3">
+    <rect width="206.0" height="76" rx="15" fill="#14b8a6"/>
+    <rect x="5" y="3" width="196.0" height="66" rx="11" fill="#dcfdf4"/>
+    <text x="103.0" y="33" fill="#074d48" text-anchor="middle" font-size="22" font-weight="700">JS</text>
+    <path transform="translate(80.0 52)" d="M0 -9 2.65 -3 9 -2.8 4 1.6 5.6 8 0 4.4 -5.6 8 -4 1.6 -9 -2.8 -2.65 -3Z" stroke-linejoin="round" fill="#d97706" stroke="#b45309" stroke-opacity="1" stroke-width="1.4"/><path transform="translate(103.0 52)" d="M0 -9 2.65 -3 9 -2.8 4 1.6 5.6 8 0 4.4 -5.6 8 -4 1.6 -9 -2.8 -2.65 -3Z" stroke-linejoin="round" fill="none" stroke="#074d48" stroke-opacity="0.25" stroke-width="1.4"/><path transform="translate(126.0 52)" d="M0 -9 2.65 -3 9 -2.8 4 1.6 5.6 8 0 4.4 -5.6 8 -4 1.6 -9 -2.8 -2.65 -3Z" stroke-linejoin="round" fill="none" stroke="#074d48" stroke-opacity="0.25" stroke-width="1.4"/>
+  </g>
+</g>
+<g transform="translate(236.0 151)" filter="url(#keyShadow)">
+  <title>Java · 미평가</title>
+  <rect y="10" width="206.0" height="76" rx="15" fill="#0f766e"/>
+  <g class="k4">
+    <rect width="206.0" height="76" rx="15" fill="#14b8a6"/>
+    <rect x="5" y="3" width="196.0" height="66" rx="11" fill="#dcfdf4"/>
+    <text x="103.0" y="33" fill="#074d48" text-anchor="middle" font-size="22" font-weight="700">Java</text>
+    <text x="103.0" y="58" text-anchor="middle" fill="#074d48" font-size="16">—</text>
+  </g>
+</g>
+<g transform="translate(18.0 250)" filter="url(#keyShadow)">
+  <title>SQLite · 1</title>
+  <rect y="10" width="424.0" height="76" rx="15" fill="#0f766e"/>
+  <g class="k5">
+    <rect width="424.0" height="76" rx="15" fill="#14b8a6"/>
+    <rect x="5" y="3" width="414.0" height="66" rx="11" fill="#dcfdf4"/>
+    <text x="212.0" y="33" fill="#074d48" text-anchor="middle" font-size="22" font-weight="700">SQLite</text>
+    <path transform="translate(189.0 52)" d="M0 -9 2.65 -3 9 -2.8 4 1.6 5.6 8 0 4.4 -5.6 8 -4 1.6 -9 -2.8 -2.65 -3Z" stroke-linejoin="round" fill="#d97706" stroke="#b45309" stroke-opacity="1" stroke-width="1.4"/><path transform="translate(212.0 52)" d="M0 -9 2.65 -3 9 -2.8 4 1.6 5.6 8 0 4.4 -5.6 8 -4 1.6 -9 -2.8 -2.65 -3Z" stroke-linejoin="round" fill="none" stroke="#074d48" stroke-opacity="0.25" stroke-width="1.4"/><path transform="translate(235.0 52)" d="M0 -9 2.65 -3 9 -2.8 4 1.6 5.6 8 0 4.4 -5.6 8 -4 1.6 -9 -2.8 -2.65 -3Z" stroke-linejoin="round" fill="none" stroke="#074d48" stroke-opacity="0.25" stroke-width="1.4"/>
+  </g>
+</g>
+<g transform="translate(18 362)"><rect width="6" height="21" rx="3" fill="#fbbf24"/><text x="16" y="17" font-size="19" font-weight="700" fill="#f8fafc">AI 및 데이터분석</text><text x="424" y="16" text-anchor="end" font-size="12" fill="#fbbf24" letter-spacing="1.2">AI &amp; DATA</text></g>
+<g transform="translate(18.0 396)" filter="url(#keyShadow)">
+  <title>Pandas · 3</title>
+  <rect y="10" width="206.0" height="76" rx="15" fill="#b45309"/>
+  <g class="k6">
+    <rect width="206.0" height="76" rx="15" fill="#fbbf24"/>
+    <rect x="5" y="3" width="196.0" height="66" rx="11" fill="#fff5d6"/>
+    <text x="103.0" y="33" fill="#713807" text-anchor="middle" font-size="22" font-weight="700">Pandas</text>
+    <path transform="translate(80.0 52)" d="M0 -9 2.65 -3 9 -2.8 4 1.6 5.6 8 0 4.4 -5.6 8 -4 1.6 -9 -2.8 -2.65 -3Z" stroke-linejoin="round" fill="#bd5900" stroke="#b45309" stroke-opacity="1" stroke-width="1.4"/><path transform="translate(103.0 52)" d="M0 -9 2.65 -3 9 -2.8 4 1.6 5.6 8 0 4.4 -5.6 8 -4 1.6 -9 -2.8 -2.65 -3Z" stroke-linejoin="round" fill="#bd5900" stroke="#b45309" stroke-opacity="1" stroke-width="1.4"/><path transform="translate(126.0 52)" d="M0 -9 2.65 -3 9 -2.8 4 1.6 5.6 8 0 4.4 -5.6 8 -4 1.6 -9 -2.8 -2.65 -3Z" stroke-linejoin="round" fill="#bd5900" stroke="#b45309" stroke-opacity="1" stroke-width="1.4"/>
+  </g>
+</g>
+<g transform="translate(236.0 396)" filter="url(#keyShadow)">
+  <title>NumPy · 2</title>
+  <rect y="10" width="206.0" height="76" rx="15" fill="#b45309"/>
+  <g class="k7">
+    <rect width="206.0" height="76" rx="15" fill="#fbbf24"/>
+    <rect x="5" y="3" width="196.0" height="66" rx="11" fill="#fff5d6"/>
+    <text x="103.0" y="33" fill="#713807" text-anchor="middle" font-size="22" font-weight="700">NumPy</text>
+    <path transform="translate(80.0 52)" d="M0 -9 2.65 -3 9 -2.8 4 1.6 5.6 8 0 4.4 -5.6 8 -4 1.6 -9 -2.8 -2.65 -3Z" stroke-linejoin="round" fill="#bd5900" stroke="#b45309" stroke-opacity="1" stroke-width="1.4"/><path transform="translate(103.0 52)" d="M0 -9 2.65 -3 9 -2.8 4 1.6 5.6 8 0 4.4 -5.6 8 -4 1.6 -9 -2.8 -2.65 -3Z" stroke-linejoin="round" fill="#bd5900" stroke="#b45309" stroke-opacity="1" stroke-width="1.4"/><path transform="translate(126.0 52)" d="M0 -9 2.65 -3 9 -2.8 4 1.6 5.6 8 0 4.4 -5.6 8 -4 1.6 -9 -2.8 -2.65 -3Z" stroke-linejoin="round" fill="none" stroke="#713807" stroke-opacity="0.25" stroke-width="1.4"/>
+  </g>
+</g>
+<g transform="translate(18.0 495)" filter="url(#keyShadow)">
+  <title>SPSS · 2</title>
+  <rect y="10" width="206.0" height="76" rx="15" fill="#b45309"/>
+  <g class="k8">
+    <rect width="206.0" height="76" rx="15" fill="#fbbf24"/>
+    <rect x="5" y="3" width="196.0" height="66" rx="11" fill="#fff5d6"/>
+    <text x="103.0" y="33" fill="#713807" text-anchor="middle" font-size="22" font-weight="700">SPSS</text>
+    <path transform="translate(80.0 52)" d="M0 -9 2.65 -3 9 -2.8 4 1.6 5.6 8 0 4.4 -5.6 8 -4 1.6 -9 -2.8 -2.65 -3Z" stroke-linejoin="round" fill="#bd5900" stroke="#b45309" stroke-opacity="1" stroke-width="1.4"/><path transform="translate(103.0 52)" d="M0 -9 2.65 -3 9 -2.8 4 1.6 5.6 8 0 4.4 -5.6 8 -4 1.6 -9 -2.8 -2.65 -3Z" stroke-linejoin="round" fill="#bd5900" stroke="#b45309" stroke-opacity="1" stroke-width="1.4"/><path transform="translate(126.0 52)" d="M0 -9 2.65 -3 9 -2.8 4 1.6 5.6 8 0 4.4 -5.6 8 -4 1.6 -9 -2.8 -2.65 -3Z" stroke-linejoin="round" fill="none" stroke="#713807" stroke-opacity="0.25" stroke-width="1.4"/>
+  </g>
+</g>
+<g transform="translate(236.0 495)" filter="url(#keyShadow)">
+  <title>Scikit-learn · 1</title>
+  <rect y="10" width="206.0" height="76" rx="15" fill="#b45309"/>
+  <g class="k1">
+    <rect width="206.0" height="76" rx="15" fill="#fbbf24"/>
+    <rect x="5" y="3" width="196.0" height="66" rx="11" fill="#fff5d6"/>
+    <text x="103.0" y="33" fill="#713807" text-anchor="middle" font-size="22" font-weight="700">Scikit-learn</text>
+    <path transform="translate(80.0 52)" d="M0 -9 2.65 -3 9 -2.8 4 1.6 5.6 8 0 4.4 -5.6 8 -4 1.6 -9 -2.8 -2.65 -3Z" stroke-linejoin="round" fill="#bd5900" stroke="#b45309" stroke-opacity="1" stroke-width="1.4"/><path transform="translate(103.0 52)" d="M0 -9 2.65 -3 9 -2.8 4 1.6 5.6 8 0 4.4 -5.6 8 -4 1.6 -9 -2.8 -2.65 -3Z" stroke-linejoin="round" fill="none" stroke="#713807" stroke-opacity="0.25" stroke-width="1.4"/><path transform="translate(126.0 52)" d="M0 -9 2.65 -3 9 -2.8 4 1.6 5.6 8 0 4.4 -5.6 8 -4 1.6 -9 -2.8 -2.65 -3Z" stroke-linejoin="round" fill="none" stroke="#713807" stroke-opacity="0.25" stroke-width="1.4"/>
+  </g>
+</g>
+<g transform="translate(18.0 594)" filter="url(#keyShadow)">
+  <title>PyTorch · 1</title>
+  <rect y="10" width="206.0" height="76" rx="15" fill="#b45309"/>
+  <g class="k2">
+    <rect width="206.0" height="76" rx="15" fill="#fbbf24"/>
+    <rect x="5" y="3" width="196.0" height="66" rx="11" fill="#fff5d6"/>
+    <text x="103.0" y="33" fill="#713807" text-anchor="middle" font-size="22" font-weight="700">PyTorch</text>
+    <path transform="translate(80.0 52)" d="M0 -9 2.65 -3 9 -2.8 4 1.6 5.6 8 0 4.4 -5.6 8 -4 1.6 -9 -2.8 -2.65 -3Z" stroke-linejoin="round" fill="#bd5900" stroke="#b45309" stroke-opacity="1" stroke-width="1.4"/><path transform="translate(103.0 52)" d="M0 -9 2.65 -3 9 -2.8 4 1.6 5.6 8 0 4.4 -5.6 8 -4 1.6 -9 -2.8 -2.65 -3Z" stroke-linejoin="round" fill="none" stroke="#713807" stroke-opacity="0.25" stroke-width="1.4"/><path transform="translate(126.0 52)" d="M0 -9 2.65 -3 9 -2.8 4 1.6 5.6 8 0 4.4 -5.6 8 -4 1.6 -9 -2.8 -2.65 -3Z" stroke-linejoin="round" fill="none" stroke="#713807" stroke-opacity="0.25" stroke-width="1.4"/>
+  </g>
+</g>
+<g transform="translate(236.0 594)" filter="url(#keyShadow)">
+  <title>RAG · 1</title>
+  <rect y="10" width="206.0" height="76" rx="15" fill="#b45309"/>
+  <g class="k3">
+    <rect width="206.0" height="76" rx="15" fill="#fbbf24"/>
+    <rect x="5" y="3" width="196.0" height="66" rx="11" fill="#fff5d6"/>
+    <text x="103.0" y="33" fill="#713807" text-anchor="middle" font-size="22" font-weight="700">RAG</text>
+    <path transform="translate(80.0 52)" d="M0 -9 2.65 -3 9 -2.8 4 1.6 5.6 8 0 4.4 -5.6 8 -4 1.6 -9 -2.8 -2.65 -3Z" stroke-linejoin="round" fill="#bd5900" stroke="#b45309" stroke-opacity="1" stroke-width="1.4"/><path transform="translate(103.0 52)" d="M0 -9 2.65 -3 9 -2.8 4 1.6 5.6 8 0 4.4 -5.6 8 -4 1.6 -9 -2.8 -2.65 -3Z" stroke-linejoin="round" fill="none" stroke="#713807" stroke-opacity="0.25" stroke-width="1.4"/><path transform="translate(126.0 52)" d="M0 -9 2.65 -3 9 -2.8 4 1.6 5.6 8 0 4.4 -5.6 8 -4 1.6 -9 -2.8 -2.65 -3Z" stroke-linejoin="round" fill="none" stroke="#713807" stroke-opacity="0.25" stroke-width="1.4"/>
+  </g>
+</g>
+<g transform="translate(18.0 693)" filter="url(#keyShadow)">
+  <title>LangGraph · 1</title>
+  <rect y="10" width="424.0" height="76" rx="15" fill="#b45309"/>
+  <g class="k4">
+    <rect width="424.0" height="76" rx="15" fill="#fbbf24"/>
+    <rect x="5" y="3" width="414.0" height="66" rx="11" fill="#fff5d6"/>
+    <text x="212.0" y="33" fill="#713807" text-anchor="middle" font-size="22" font-weight="700">LangGraph</text>
+    <path transform="translate(189.0 52)" d="M0 -9 2.65 -3 9 -2.8 4 1.6 5.6 8 0 4.4 -5.6 8 -4 1.6 -9 -2.8 -2.65 -3Z" stroke-linejoin="round" fill="#bd5900" stroke="#b45309" stroke-opacity="1" stroke-width="1.4"/><path transform="translate(212.0 52)" d="M0 -9 2.65 -3 9 -2.8 4 1.6 5.6 8 0 4.4 -5.6 8 -4 1.6 -9 -2.8 -2.65 -3Z" stroke-linejoin="round" fill="none" stroke="#713807" stroke-opacity="0.25" stroke-width="1.4"/><path transform="translate(235.0 52)" d="M0 -9 2.65 -3 9 -2.8 4 1.6 5.6 8 0 4.4 -5.6 8 -4 1.6 -9 -2.8 -2.65 -3Z" stroke-linejoin="round" fill="none" stroke="#713807" stroke-opacity="0.25" stroke-width="1.4"/>
+  </g>
+</g>
+<g transform="translate(18 805)"><rect width="6" height="21" rx="3" fill="#818cf8"/><text x="16" y="17" font-size="19" font-weight="700" fill="#f8fafc">개발 환경 도구</text><text x="424" y="16" text-anchor="end" font-size="12" fill="#818cf8" letter-spacing="1.2">TOOLS</text></g>
+<g transform="translate(18.0 839)" filter="url(#keyShadow)">
+  <title>Notion · 3</title>
+  <rect y="10" width="206.0" height="76" rx="15" fill="#4338ca"/>
+  <g class="k5">
+    <rect width="206.0" height="76" rx="15" fill="#818cf8"/>
+    <rect x="5" y="3" width="196.0" height="66" rx="11" fill="#e9eaff"/>
+    <text x="103.0" y="33" fill="#332879" text-anchor="middle" font-size="22" font-weight="700">Notion</text>
+    <path transform="translate(80.0 52)" d="M0 -9 2.65 -3 9 -2.8 4 1.6 5.6 8 0 4.4 -5.6 8 -4 1.6 -9 -2.8 -2.65 -3Z" stroke-linejoin="round" fill="#d97706" stroke="#b45309" stroke-opacity="1" stroke-width="1.4"/><path transform="translate(103.0 52)" d="M0 -9 2.65 -3 9 -2.8 4 1.6 5.6 8 0 4.4 -5.6 8 -4 1.6 -9 -2.8 -2.65 -3Z" stroke-linejoin="round" fill="#d97706" stroke="#b45309" stroke-opacity="1" stroke-width="1.4"/><path transform="translate(126.0 52)" d="M0 -9 2.65 -3 9 -2.8 4 1.6 5.6 8 0 4.4 -5.6 8 -4 1.6 -9 -2.8 -2.65 -3Z" stroke-linejoin="round" fill="#d97706" stroke="#b45309" stroke-opacity="1" stroke-width="1.4"/>
+  </g>
+</g>
+<g transform="translate(236.0 839)" filter="url(#keyShadow)">
+  <title>Git · 2</title>
+  <rect y="10" width="206.0" height="76" rx="15" fill="#4338ca"/>
+  <g class="k6">
+    <rect width="206.0" height="76" rx="15" fill="#818cf8"/>
+    <rect x="5" y="3" width="196.0" height="66" rx="11" fill="#e9eaff"/>
+    <text x="103.0" y="33" fill="#332879" text-anchor="middle" font-size="22" font-weight="700">Git</text>
+    <path transform="translate(80.0 52)" d="M0 -9 2.65 -3 9 -2.8 4 1.6 5.6 8 0 4.4 -5.6 8 -4 1.6 -9 -2.8 -2.65 -3Z" stroke-linejoin="round" fill="#d97706" stroke="#b45309" stroke-opacity="1" stroke-width="1.4"/><path transform="translate(103.0 52)" d="M0 -9 2.65 -3 9 -2.8 4 1.6 5.6 8 0 4.4 -5.6 8 -4 1.6 -9 -2.8 -2.65 -3Z" stroke-linejoin="round" fill="#d97706" stroke="#b45309" stroke-opacity="1" stroke-width="1.4"/><path transform="translate(126.0 52)" d="M0 -9 2.65 -3 9 -2.8 4 1.6 5.6 8 0 4.4 -5.6 8 -4 1.6 -9 -2.8 -2.65 -3Z" stroke-linejoin="round" fill="none" stroke="#332879" stroke-opacity="0.25" stroke-width="1.4"/>
+  </g>
+</g>
+<g transform="translate(18.0 938)" filter="url(#keyShadow)">
+  <title>Jupyter Notebook · 2</title>
+  <rect y="10" width="206.0" height="76" rx="15" fill="#4338ca"/>
+  <g class="k7">
+    <rect width="206.0" height="76" rx="15" fill="#818cf8"/>
+    <rect x="5" y="3" width="196.0" height="66" rx="11" fill="#e9eaff"/>
+    <text x="103.0" y="33" fill="#332879" text-anchor="middle" font-size="19" font-weight="700">Jupyter Notebook</text>
+    <path transform="translate(80.0 52)" d="M0 -9 2.65 -3 9 -2.8 4 1.6 5.6 8 0 4.4 -5.6 8 -4 1.6 -9 -2.8 -2.65 -3Z" stroke-linejoin="round" fill="#d97706" stroke="#b45309" stroke-opacity="1" stroke-width="1.4"/><path transform="translate(103.0 52)" d="M0 -9 2.65 -3 9 -2.8 4 1.6 5.6 8 0 4.4 -5.6 8 -4 1.6 -9 -2.8 -2.65 -3Z" stroke-linejoin="round" fill="#d97706" stroke="#b45309" stroke-opacity="1" stroke-width="1.4"/><path transform="translate(126.0 52)" d="M0 -9 2.65 -3 9 -2.8 4 1.6 5.6 8 0 4.4 -5.6 8 -4 1.6 -9 -2.8 -2.65 -3Z" stroke-linejoin="round" fill="none" stroke="#332879" stroke-opacity="0.25" stroke-width="1.4"/>
+  </g>
+</g>
+<g transform="translate(236.0 938)" filter="url(#keyShadow)">
+  <title>Docker · 1</title>
+  <rect y="10" width="206.0" height="76" rx="15" fill="#4338ca"/>
+  <g class="k8">
+    <rect width="206.0" height="76" rx="15" fill="#818cf8"/>
+    <rect x="5" y="3" width="196.0" height="66" rx="11" fill="#e9eaff"/>
+    <text x="103.0" y="33" fill="#332879" text-anchor="middle" font-size="22" font-weight="700">Docker</text>
+    <path transform="translate(80.0 52)" d="M0 -9 2.65 -3 9 -2.8 4 1.6 5.6 8 0 4.4 -5.6 8 -4 1.6 -9 -2.8 -2.65 -3Z" stroke-linejoin="round" fill="#d97706" stroke="#b45309" stroke-opacity="1" stroke-width="1.4"/><path transform="translate(103.0 52)" d="M0 -9 2.65 -3 9 -2.8 4 1.6 5.6 8 0 4.4 -5.6 8 -4 1.6 -9 -2.8 -2.65 -3Z" stroke-linejoin="round" fill="none" stroke="#332879" stroke-opacity="0.25" stroke-width="1.4"/><path transform="translate(126.0 52)" d="M0 -9 2.65 -3 9 -2.8 4 1.6 5.6 8 0 4.4 -5.6 8 -4 1.6 -9 -2.8 -2.65 -3Z" stroke-linejoin="round" fill="none" stroke="#332879" stroke-opacity="0.25" stroke-width="1.4"/>
+  </g>
+</g>
+</svg>

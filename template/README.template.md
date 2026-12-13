@@ -1,48 +1,137 @@
-<p align="center">
-  <a href="https://github.com/slider051/web-portfolio"><img src="./assets/profile-banner.svg" alt="slider051 · Python, Django, 데이터 분석과 AI" width="100%"></a>
-</p>
+<div align="center">
 
-안녕하세요, **slider051**입니다. Python과 Django로 웹 서비스를 만들고, Pandas로 데이터를 다루는 방법을 공부하고 있습니다.
+  <!-- 1. Wave Header Banner -->
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:1e293b,100:38bdf8&height=210&section=header&text=slider051%20%F0%9F%AA%90&fontSize=46&fontColor=ffffff&fontAlignY=38&animation=fadeIn&desc=Python%20%E2%80%A2%20Django%20%E2%80%A2%20Data%20Analysis%20%E2%80%A2%20AI&descSize=16&descAlignY=60" width="100%"/>
 
-공부한 내용을 Notion에 옮길 때마다 수식을 다시 입력하는 일이 번거로워 수식 변환기를 만들었습니다. 요즘은 AI와 함께 기능을 만들면서, 예상과 다른 답이 나오면 어떤 입력과 처리 과정이 결과를 바꿨는지 살펴보고 있습니다.
+  <!-- 2. Signature Animated Celestial Geometry Emblem -->
+  <a href="https://github.com/slider051" target="_blank">
+    <img src="./assets/celestial-geometry.svg" width="135" alt="Celestial Geometry Emblem"/>
+  </a>
 
-**[웹 포트폴리오 전체 보기 →](https://github.com/slider051/web-portfolio)**
+  <h2>🪐 slider051 (Python · Web · AI)</h2>
 
-## Projects
+  <!-- Real-time Typing SVG -->
+  <a href="https://github.com/slider051" target="_blank">
+    <img src="https://readme-typing-svg.demolab.com?font=Plus+Jakarta+Sans&weight=700&size=17&duration=3000&pause=1200&color=38BDF8&center=true&vCenter=true&width=620&lines=Hello+World!+I'm+slider051+%F0%9F%AA%90%E2%9C%A8;Python+%C2%B7+Django+%C2%B7+Data+Analysis;Building+web+tools+for+everyday+tasks" alt="Typing SVG" />
+  </a>
 
-| 프로젝트 | 제가 살펴본 문제 | 주요 기술 |
-| :--- | :--- | :--- |
-| [Django 게시판](https://github.com/slider051/web-portfolio/tree/main/projects/django-articles) | 글을 저장하고 새로고침해도 같은 글이 다시 작성되지 않도록, 저장 요청과 상세 조회를 분리했습니다. | Python · Django · SQLite |
-| [CampNote](https://github.com/slider051/web-portfolio/tree/main/projects/campnote) | 조건에 맞는 캠핑장이 부족할 때와 길찾기 요청이 실패했을 때, 다음 검색이 어떻게 달라져야 하는지 비교했습니다. | Python · FastAPI · LangGraph |
-| [AI → Notion 수식 변환기](https://github.com/slider051/web-portfolio/tree/main/projects/notion-math-converter) | 코드 안의 달러 기호는 그대로 두고, 본문에서 필요한 수식만 골라 복사할 수 있게 했습니다. | JavaScript · HTML · LaTeX |
+  <!-- 3D Glossy Badges -->
+  <p>
+    <a href="https://github.com/slider051" target="_blank">
+      <img src="https://img.shields.io/badge/Python-6D28D9?style=plastic&logo=python&logoColor=white"/>
+    </a>
+    <a href="https://github.com/slider051" target="_blank">
+      <img src="https://img.shields.io/badge/Django-0F766E?style=plastic&logo=django&logoColor=white"/>
+    </a>
+    <a href="https://github.com/slider051" target="_blank">
+      <img src="https://img.shields.io/badge/Pandas-0284C7?style=plastic&logo=pandas&logoColor=white"/>
+    </a>
+  </p>
 
-## Skills
+  <!-- Social Badges -->
+  <p>
+    <a href="https://github.com/slider051" target="_blank">
+      <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=GitHub&logoColor=white"/>
+    </a>
+    <a href="https://github.com/slider051/web-portfolio">
+      <img src="https://img.shields.io/badge/Web_Portfolio-0284C7?style=for-the-badge&logo=github&logoColor=white"/>
+    </a>
+  </p>
 
-| 🟢 언어 및 프레임워크 | 🟡 AI 및 데이터분석 | ⚪ 개발 환경 도구 |
-| :--- | :--- | :--- |
-| [Python](https://github.com/slider051/web-portfolio/blob/main/projects/django-articles/articles/views.py) ⭐⭐⭐ | Pandas ⭐⭐⭐ | Notion ⭐⭐⭐ |
-| [Django](https://github.com/slider051/web-portfolio/tree/main/projects/django-articles/) ⭐⭐⭐ | NumPy ⭐⭐ | Git ⭐⭐ |
-| [JS](https://github.com/slider051/web-portfolio/blob/main/projects/notion-math-converter/index.html) ⭐ | SPSS ⭐⭐ | Jupyter Notebook ⭐⭐ |
-| Java | Scikit-learn ⭐ | Docker ⭐ |
-| [SQLite](https://github.com/slider051/web-portfolio/blob/main/projects/campnote/app/api/camping.py) ⭐ | PyTorch ⭐ | |
-| | RAG ⭐ | |
-| | [LangGraph](https://github.com/slider051/web-portfolio/blob/main/projects/campnote/app/camping_agent.py) ⭐ | |
+  <br/>
+  <hr/>
+  <br/>
 
-별은 제가 평가한 활용 수준입니다. ⭐⭐⭐ 상 · ⭐⭐ 중 · ⭐ 하 · 별이 없는 항목은 미평가입니다. 링크가 있는 기술은 관련 코드를 바로 볼 수 있습니다.
+  <!-- 3. 3D Core Pillars -->
+  <h2>🧊 3D Core Pillars · Projects</h2>
+  <img src="./assets/3d-milestone-cubes.svg" width="100%" alt="Django 게시판, CampNote, AI → Notion 수식 변환기"/>
 
-## GitHub 활동
+  <br/><br/>
 
-<p align="center">
+  <p><a href="https://github.com/slider051/web-portfolio/tree/main/projects/django-articles"><b>Django 게시판</b></a>　·　<a href="https://github.com/slider051/web-portfolio/tree/main/projects/campnote"><b>CampNote</b></a>　·　<a href="https://github.com/slider051/web-portfolio/tree/main/projects/notion-math-converter"><b>AI → Notion 수식 변환기</b></a></p>
+
+  <!-- 4. 3D Keycaps Skill Deck -->
+  <h2>🎹 3D Tactile Skill Deck</h2>
+  <p><sub>기술 활용도　★★★ 상　·　★★ 중　·　★ 하　·　— 미평가</sub></p>
+
+  <picture>
+    <source media="(max-width: 640px)" srcset="./assets/3d-keycaps-mobile.svg">
+    <img src="./assets/3d-keycaps.svg" width="100%" alt="언어 및 프레임워크: Python ★★★, Django ★★★, JS ★, Java 미평가, SQLite ★. AI 및 데이터분석: Pandas ★★★, NumPy ★★, SPSS ★★, Scikit-learn ★, PyTorch ★, RAG ★, LangGraph ★. 개발 환경 도구: Notion ★★★, Git ★★, Jupyter Notebook ★★, Docker ★.">
+  </picture>
+
+  <br/><br/>
+
+  <!-- 5. Visual R&D Lab -->
+  <h2>🧪 Visual R&D Lab: Geometric &amp; Shader Observatory</h2>
+  <p><sub>기하학과 파형을 표현한 SVG 애니메이션 🔭</sub></p>
+
+  <img src="./assets/visual-lab-hud.svg" width="100%" alt="Visual Lab HUD Telemetry Console"/>
+
+  <br/><br/>
+
+  <!-- 6. Spatial Architecture Matrix -->
+  <h2>📐 Project Notes</h2>
+  <table width="100%">
+    <tr>
+      <td width="33%" align="center" valign="top">
+        <br/><b>🧊 Django</b><br/><br/>
+        <p>저장 후 상세 화면에서 새로고침했을 때 글이 다시 등록되지 않는지 확인했습니다.</p>
+      </td>
+      <td width="33%" align="center" valign="top">
+        <br/><b>🏕️ CampNote</b><br/><br/>
+        <p>캠핑장 후보가 부족한 경우와 길찾기 요청에 실패한 경우의 처리 방식을 비교했습니다.</p>
+      </td>
+      <td width="34%" align="center" valign="top">
+        <br/><b>✍️ AI → Notion</b><br/><br/>
+        <p>코드 안에 있는 달러 기호는 그대로 두고 본문에서 수식만 골라 복사하도록 했습니다.</p>
+      </td>
+    </tr>
+  </table>
+
+  <br/>
+
+  <!-- 7. 3D Contribution Grass & Telemetry -->
+  <h2>🌱 3D Contribution Grass &amp; Telemetry</h2>
+  <img src="./profile-3d-contrib/profile-night-rainbow.svg" width="100%" alt="3D Isometric Contribution Grass"/>
+
+  <br/><br/>
+
+  <p>
+    <img src="./profile-summary-card-output/tokyonight/3-stats.svg" width="48%" alt="GitHub Stats">
+    <img src="./profile-summary-card-output/tokyonight/2-most-commit-language.svg" width="48%" alt="Languages">
+  </p>
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="./assets/github-contribution-grid-snake-dark.svg">
-    <img src="./assets/github-contribution-grid-snake.svg" width="100%" alt="slider051의 GitHub 기여 기록">
+    <img src="./assets/github-contribution-grid-snake.svg" width="100%" alt="Contribution snake">
   </picture>
-</p>
 
-<details>
-  <summary>3D 기여 그래프와 활동 통계 보기</summary>
-  <p align="center">
-    <img src="./profile-3d-contrib/profile-night-rainbow.svg" width="100%" alt="날짜별 기여도 3D 그래프">
-    <img src="./profile-summary-card-output/tokyonight/0-profile-details.svg" width="100%" alt="GitHub 활동 요약">
-  </p>
-</details>
+  <!-- 8. Orbital Roadmap -->
+  <h2>🛰️ Orbital Roadmap: 2026 Trajectory</h2>
+  <table width="100%">
+    <tr>
+      <td width="25%" align="left" valign="top"><b>🚀 Phase 01: Core Web</b><br/>Python · Django · SQLite</td>
+      <td width="25%" align="left" valign="top"><b>🪐 Phase 02: Data Analysis</b><br/>Pandas · NumPy · SPSS</td>
+      <td width="25%" align="left" valign="top"><b>🛰️ Phase 03: AI</b><br/>PyTorch · RAG · LangGraph</td>
+      <td width="25%" align="left" valign="top"><b>🌌 Phase 04: Tools</b><br/>Git · Notion · Docker</td>
+    </tr>
+  </table>
+
+  <br/>
+
+  <!-- 9. Celestial Observational Lounge -->
+  <h2>🌌 Celestial Observational Lounge</h2>
+
+```text
+       ✦        .        🪐       .       ✦        .       ✨
+             .              *               .       *
+       .       ┌───────⟡ Cosmic Coordinate ⟡───────┐       .
+           *   │  "Learning through small experiments,     │   .
+    ✨         │   and building useful web tools.   "     │         🪐
+       .       └───────────────────────────────────┘       *
+             *        .          ✦         .         *
+"Thank you for exploring this digital cosmos! Open for collaborations & tech discussions 🌌🛰️"
+```
+
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:38bdf8,50:1e293b,100:0f172a&height=100&section=footer" width="100%"/>
+
+</div>
