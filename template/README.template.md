@@ -44,11 +44,11 @@
 
   <!-- 3. 3D Core Pillars -->
   <h2>🧊 3D Core Pillars · Projects</h2>
-  <img src="./assets/3d-milestone-cubes.svg" width="100%" alt="Django 게시판, CampNote, AI → Notion 수식 변환기"/>
+  <img src="./assets/3d-milestone-cubes.svg" width="100%" alt="프롬프트 템플릿, 싸피레이스, CampNote"/>
 
   <br/><br/>
 
-  <p><a href="https://github.com/slider051/portfolio/tree/main/learning/django"><b>Django 게시판</b></a>　·　<a href="https://github.com/slider051/portfolio/tree/main/projects/campnote"><b>CampNote</b></a>　·　<a href="https://github.com/slider051/portfolio/tree/main/projects/notion-math-converter"><b>AI → Notion 수식 변환기</b></a></p>
+  <p><a href="https://github.com/slider051/portfolio#%ED%8C%80-%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8"><b>프롬프트 템플릿</b></a>　·　<a href="https://github.com/slider051/portfolio#%ED%8C%80-%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8"><b>싸피레이스</b></a>　·　<a href="https://github.com/slider051/portfolio/tree/main/projects/campnote"><b>CampNote</b></a></p>
 
   <!-- 4. 3D Keycaps Skill Deck -->
   <h2>🎹 3D Tactile Skill Deck</h2>
@@ -74,16 +74,16 @@
   <table width="100%">
     <tr>
       <td width="33%" align="center" valign="top">
-        <br/><b>🧊 Django</b><br/><br/>
-        <p>저장 후 상세 화면에서 새로고침했을 때 글이 다시 등록되지 않는지 확인했습니다.</p>
+        <br/><b>💬 프롬프트 템플릿</b><br/><br/>
+        <p>주제 후보 3개를 제안하고, 1일차에 기능을 필수·핵심·심화로 나눠 먼저 만들 범위를 정했습니다.</p>
       </td>
       <td width="33%" align="center" valign="top">
-        <br/><b>🏕️ CampNote</b><br/><br/>
-        <p>캠핑장 후보가 부족한 경우와 길찾기 요청에 실패한 경우의 처리 방식을 비교했습니다.</p>
+        <br/><b>🏎️ 싸피레이스</b><br/><br/>
+        <p>단순한 코드부터 달려 보며 AI가 잘못 이해한 부분을 찾고, 기록과 맞는 원인을 골랐습니다.</p>
       </td>
       <td width="34%" align="center" valign="top">
-        <br/><b>✍️ AI → Notion</b><br/><br/>
-        <p>코드 안에 있는 달러 기호는 그대로 두고 본문에서 수식만 골라 복사하도록 했습니다.</p>
+        <br/><b>🏕️ CampNote</b><br/><br/>
+        <p>캠핑장 후보가 부족한 경우와 길찾기 요청에 실패한 경우의 처리 방식을 비교했습니다.</p>
       </td>
     </tr>
   </table>

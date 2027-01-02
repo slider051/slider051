@@ -51,11 +51,11 @@
       </g>
       <!-- Text -->
       <rect x="86" y="22" width="136" height="20" rx="10" fill="#2e1065"/>
-      <text x="154" y="36" text-anchor="middle" class="c-tag" fill="#c4b5fd">01 · WEB</text>
-      <text x="86" y="64" class="c-title">Django</text>
-      <text x="86" y="84" class="c-title" fill="#a78bfa">게시판</text>
-      <text x="86" y="108" class="c-sub">글 작성과 입력 검증</text>
-      <text x="86" y="125" class="c-sub">SQLite 저장 후 상세 조회</text>
+      <text x="154" y="36" text-anchor="middle" class="c-tag" fill="#c4b5fd">01 · TEAM</text>
+      <text x="86" y="64" class="c-title">프롬프트</text>
+      <text x="86" y="84" class="c-title" fill="#a78bfa">템플릿</text>
+      <text x="86" y="108" class="c-sub">질문을 찾고 고치고 저장</text>
+      <text x="86" y="125" class="c-sub">기획, 화면 개발, 배포 준비</text>
     </g>
   </g>
 
@@ -74,11 +74,11 @@
       </g>
       <!-- Text -->
       <rect x="86" y="22" width="132" height="20" rx="10" fill="#083344"/>
-      <text x="152" y="36" text-anchor="middle" class="c-tag" fill="#67e8f9">02 · AI</text>
-      <text x="86" y="64" class="c-title">CampNote</text>
-      <text x="86" y="84" class="c-title" fill="#38bdf8">캠핑장 찾기</text>
-      <text x="86" y="108" class="c-sub">조건에 맞는 후보 검색</text>
-      <text x="86" y="125" class="c-sub">경로 조회와 일정 저장</text>
+      <text x="152" y="36" text-anchor="middle" class="c-tag" fill="#67e8f9">02 · TEAM</text>
+      <text x="86" y="64" class="c-title">싸피레이스</text>
+      <text x="86" y="84" class="c-title" fill="#38bdf8">자율주행 대회</text>
+      <text x="86" y="108" class="c-sub">센서 값으로 달리는 자동차</text>
+      <text x="86" y="125" class="c-sub">AI의 추측을 기록으로 확인</text>
     </g>
   </g>
 
@@ -97,11 +97,11 @@
       </g>
       <!-- Text -->
       <rect x="86" y="22" width="142" height="20" rx="10" fill="#451a03"/>
-      <text x="157" y="36" text-anchor="middle" class="c-tag" fill="#fde68a">03 · TOOL</text>
-      <text x="86" y="64" class="c-title">AI → Notion</text>
-      <text x="86" y="84" class="c-title" fill="#fbbf24">수식 변환기</text>
-      <text x="86" y="108" class="c-sub">코드 블록은 그대로 두고</text>
-      <text x="86" y="125" class="c-sub">필요한 수식만 복사</text>
+      <text x="157" y="36" text-anchor="middle" class="c-tag" fill="#fde68a">03 · AI</text>
+      <text x="86" y="64" class="c-title">CampNote</text>
+      <text x="86" y="84" class="c-title" fill="#fbbf24">캠핑장 찾기</text>
+      <text x="86" y="108" class="c-sub">조건에 맞는 후보 검색</text>
+      <text x="86" y="125" class="c-sub">경로 조회와 일정 저장</text>
     </g>
   </g>
 </svg>
