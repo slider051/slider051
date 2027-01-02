@@ -105,20 +105,7 @@
     <img src="./assets/github-contribution-grid-snake.svg" width="100%" alt="Contribution snake">
   </picture>
 
-  <!-- 8. Orbital Roadmap -->
-  <h2>🛰️ Orbital Roadmap: 2026 Trajectory</h2>
-  <table width="100%">
-    <tr>
-      <td width="25%" align="left" valign="top"><b>🚀 Phase 01: Core Web</b><br/>Python · Django · SQLite</td>
-      <td width="25%" align="left" valign="top"><b>🪐 Phase 02: Data Analysis</b><br/>Pandas · NumPy · SPSS</td>
-      <td width="25%" align="left" valign="top"><b>🛰️ Phase 03: AI</b><br/>PyTorch · RAG · LangGraph</td>
-      <td width="25%" align="left" valign="top"><b>🌌 Phase 04: Tools</b><br/>Git · Notion · Docker</td>
-    </tr>
-  </table>
-
-  <br/>
-
-  <!-- 9. Celestial Observational Lounge -->
+  <!-- 8. Celestial Observational Lounge -->
   <h2>🌌 Celestial Observational Lounge</h2>
 
 ```text
